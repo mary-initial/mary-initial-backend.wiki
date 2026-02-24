@@ -32,6 +32,8 @@ Til senere versioner af event-featuren forventer vi følgende ønsker:
 Typisk artikler Helle, Jakob og Martin m.fl. opretter nu vha. copy paste fra Rigshospitalets og Marys hjemmesider for at vi kan komme i gang.
 Artikelmoduler om praktisk info, om afdelinger og hvad der kommer på MARYS.
 
+<img width="1110" height="573" alt="image" src="https://github.com/user-attachments/assets/75e70e52-dd52-443a-a51c-8fa03533f461" />
+
 
 
 
