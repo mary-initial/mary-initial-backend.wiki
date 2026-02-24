@@ -22,6 +22,7 @@ Redaktørerne skal i et WYSIWYG (eller tilsvarende brugervenligt system med prev
 * Billede 
 * Kort video
 * V1 af segmentering på målgrupper (fx. "for alle" eller "for patienter i isolation" - disse labels skal også kunne konfigureres)
+https://www.figma.com/proto/ZUVuN9ES63Tyfi8q7n26ju/Aktivitet?node-id=34-4228&t=ZPXlHtbCeeHkc1Si-1 
 
 Til senere versioner af event-featuren forventer vi følgende ønsker:
 - Gentagne begivenheder (i dag opretter de fx et event til det samme hver uge)
@@ -34,13 +35,23 @@ Artikelmoduler om praktisk info, om afdelinger og hvad der kommer på MARYS.
 
 <img width="1099" height="592" alt="image" src="https://github.com/user-attachments/assets/51a3d806-06d3-4c30-bed0-d93a225e28d6" />
 
-Test af billede
+Skal understøtte designsystemets artikelmodul.
 
+## Præsentation af muligheder + kunst
+Denne artikeltype skal understøtte activity pages, som både bruges til at beskrive statiske (dvs. ikke kalenderevents) muligheder som kommer på Marys, og muligheder som findes på Rigshospitalet i dag.
+<img width="385" height="838" alt="image" src="https://github.com/user-attachments/assets/5219f689-3683-4bdb-97ea-ba28e8da88be" />
 
+Version 1:
+- Titel
+- Underrubrik
+- Beskrivelse
+- Foto
+- Beskrivelse af lokation (men skal integreres med GPS og wayfindingen senere - overvej at udskyd denne)
 
-
-
- 
-
-
-
+OBS ift. videre udvikling:
+- Vi kommer snart til at ønske os version, hvor man kan scanne en QR-kode monteret på en statue, og få loaded beskrivelsen af kunstværket i web, UDEN at man har downloadet vores app. 
+- Integration med wayfinding
+- Især i artikler om kunst forventer vi flere ønsker til video, audio, særlige layouts og fx indtastning af info om materialer og kunstner.
+- Åbningstider
+- Tilgængelighed
+- Sprogversionering
