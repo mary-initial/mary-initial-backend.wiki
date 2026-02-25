@@ -14,18 +14,21 @@ Eksempel på indhold, som redaktørerne gerne vil udvide med foto, video, mere t
 [Månedsoversigt december 2025.pdf](https://github.com/user-attachments/files/25526018/Manedsoversigt.december.2025.pdf)
 
 Følgende design komponenter anvendes til kalenderen: 
+
 # | Komponent
 -- | --
-1 | Closed circle button
-2 | Sub Page Headers
-3 | Section header
-4 | List Card
-5 | Featured Event
-6 | Activity Card
-7 | Open Card Large
-8 | Action sheet
-9 | Sheet Top
-10 | Calendar (Full calendar + Calendar anchor)
-11 | _Date row digits
-12 | Digits
-13 | Zone Markers
+* 1 | Closed circle button
+* 2 | Sub Page Headers
+* 3 | Section header
+* 4 | List Card
+* 5 | Featured Event
+* 6 | Activity Card
+* 7 | Open Card Large
+* 8 | Action sheet
+* 9 | Sheet Top
+* 10 | Calendar (Full calendar + Calendar anchor)
+* 11 | _Date row digits
+* 12 | Digits
+* 13 | Zone Markers
+
+
