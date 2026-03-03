@@ -4,3 +4,6 @@ Præsentation fra arbejde med roller og adgange: https://www.figma.com/proto/Pxg
 
 Muligvis har Digitaliseringstyrelsen udviklet noget vi kan bruge
 https://digst.dk/it-loesninger/digitalt-samtykke/ 
+
+https://digst.dk/it-loesninger/digital-fuldmagt/vejledninger/#accordion-sadan-anvender-jeres-organisation-fuldmagter-som-i-har-faet-af-en-borger
+
