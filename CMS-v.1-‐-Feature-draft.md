@@ -11,7 +11,7 @@ Roadmap har en vis usikkerhed, da vi pt. ikke har de fremtidige redaktører og e
 
 Ift. frontenden skal de ifm. med refinement se på, hvordan de vil tilrettelægge implementeringen af designsystemet - om alle components bygges samtidigt, eller om de fokusere på at understøtte udvalgte moduler først. 
 
-Redaktørerne skal i et WYSIWYG (eller tilsvarende brugervenligt system med preview) have mulighed for at indtaste følgende data:
+Redaktørerne skal i et WYSIWYG (eller tilsvarende brugervenligt system med preview - obs på at vi har flere kanaler til preview) have mulighed for at indtaste følgende data:
 
 ## Events/Begivenheder:
 * Titel
@@ -46,6 +46,9 @@ Version 1:
 - Underrubrik
 - Beskrivelse
 - Foto
+- Kunstner
+- Medium
+- Sponsor/kreditering
 - Beskrivelse af lokation (men skal integreres med GPS og wayfindingen senere - overvej at udskyd denne)
 
 OBS ift. videre udvikling:
