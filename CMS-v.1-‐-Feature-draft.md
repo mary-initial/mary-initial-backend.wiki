@@ -1,7 +1,7 @@
 ## CMS i Umbraco
 
 Brugeradgange: Interne i Region H., dvs. vha. AD når muligt, ellers i første omgang mere håndholdt. 
-Roller: 
+Roller v.1: 
 * Admin
 * Redaktør
 
@@ -11,23 +11,29 @@ Roadmap har en vis usikkerhed, da vi pt. ikke har de fremtidige redaktører og e
 
 Ift. frontenden skal de ifm. med refinement se på, hvordan de vil tilrettelægge implementeringen af designsystemet - om alle components bygges samtidigt, eller om de fokusere på at understøtte udvalgte moduler først. 
 
-Redaktørerne skal i et WYSIWYG (eller tilsvarende brugervenligt system med preview - obs på at vi har flere kanaler til preview) have mulighed for at indtaste følgende data:
-
 ## Events/Begivenheder:
 * Titel
-* Undertitel
-* Brødtekst
+* Undertitel/introtekst
+* Brødtekst - flere blokke
 * Tid - start->slut (skal senere kunne eksporteres til egen kalender så tænker på formater)
 * Lokation - tekstbeskrivelse (skal integreres med wayfinding senere. Forslag at redaktørerne vælger mellem prædefinerede lokationer for begivenheder, som er oprettede som POIs med koordinater, fordi begivenhederne foregår på kendte, gentagende lokationer - eller må beskrives i tekst)
-* Billede 
-* Kort video
+* Billede - primært billede (med fokuspunkt, skal kunne virke i flere formater). Også galleri man kan swipe igennem. 
+* Kort video (V2)
 * V1 af segmentering på målgrupper (fx. "for alle" eller "for patienter i isolation" - disse labels skal også kunne konfigureres)
 https://www.figma.com/proto/ZUVuN9ES63Tyfi8q7n26ju/Aktivitet?node-id=34-4228&t=ZPXlHtbCeeHkc1Si-1 
+
+## Funktionelle krav :
+* Preview fremfor WYSIWYG - omnichannel preview
+* Ikke rich text og html - der må ikke komme alle mulige skrifttyper og farver ind.
+* Tænk brugervenlighed i backend og genbrug evt. ikoner og wording fra app-designet
+* Enkle muligheder for at customize layout - især farvevælg - efter fastlagte designmuligheder
+* Metadata-struktur - Skal afklares nærmere 
 
 Til senere versioner af event-featuren forventer vi følgende ønsker:
 - Gentagne begivenheder (i dag opretter de fx et event til det samme hver uge)
 - Målgruppe
 - Tilmelding
+- Senere skal vi have mulighed for at understøtte templates som er låst af admins og kan anvendes af redaktører.
 
 ## Artikler med info til alle
 Typisk artikler Helle, Jakob og Martin m.fl. opretter nu vha. copy paste fra Rigshospitalets og Marys hjemmesider for at vi kan komme i gang.
@@ -36,6 +42,7 @@ Artikelmoduler om praktisk info, om afdelinger og hvad der kommer på MARYS.
 <img width="1099" height="592" alt="image" src="https://github.com/user-attachments/assets/51a3d806-06d3-4c30-bed0-d93a225e28d6" />
 
 Skal understøtte designsystemets artikelmodul.
+V2
 
 ## Præsentation af muligheder + kunst
 Denne artikeltype skal understøtte activity pages, som både bruges til at beskrive statiske (dvs. ikke kalenderevents) muligheder som kommer på Marys, og muligheder som findes på Rigshospitalet i dag.
