@@ -20,7 +20,16 @@ Ift. frontenden skal de ifm. med refinement se på, hvordan de vil tilrettelægg
 * Billede - primært billede (med fokuspunkt, skal kunne virke i flere formater). Også galleri man kan swipe igennem. 
 * Kort video (V2)
 * V1 af segmentering på målgrupper (fx. "for alle" eller "for patienter i isolation" - disse labels skal også kunne konfigureres)
+
+Til senere versioner af event-featuren forventer vi følgende ønsker:
+- Gentagne begivenheder (i dag opretter de fx et event til det samme hver uge)
+- Målgruppe
+- Tilmelding
+- Senere skal vi have mulighed for at understøtte templates som er låst af admins og kan anvendes af redaktører.
+
 https://www.figma.com/proto/ZUVuN9ES63Tyfi8q7n26ju/Aktivitet?node-id=34-4228&t=ZPXlHtbCeeHkc1Si-1 
+
+
 
 ## Funktionelle krav :
 * Preview fremfor WYSIWYG - omnichannel preview
@@ -29,11 +38,7 @@ https://www.figma.com/proto/ZUVuN9ES63Tyfi8q7n26ju/Aktivitet?node-id=34-4228&t=Z
 * Enkle muligheder for at customize layout - især farvevælg - efter fastlagte designmuligheder
 * Metadata-struktur - Skal afklares nærmere 
 
-Til senere versioner af event-featuren forventer vi følgende ønsker:
-- Gentagne begivenheder (i dag opretter de fx et event til det samme hver uge)
-- Målgruppe
-- Tilmelding
-- Senere skal vi have mulighed for at understøtte templates som er låst af admins og kan anvendes af redaktører.
+
 
 ## Artikler med info til alle
 Typisk artikler Helle, Jakob og Martin m.fl. opretter nu vha. copy paste fra Rigshospitalets og Marys hjemmesider for at vi kan komme i gang.
